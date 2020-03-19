@@ -1,1 +1,0 @@
-The flywheel speed characteristic
