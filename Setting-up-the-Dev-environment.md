@@ -21,3 +21,13 @@ You will also need to install some extensions within VS Code to edit and work wi
 The project was built on Windows 10, as such there are a couple settings that will need to be updated for Mac and Linux workstations for the C++ language server to find the header files for the Arduino variant being used.
 
 - Depending on your workstation, you may have to setup the symbolic link from the shared folder within the workspace to the shared folder under sketches.
+
+# Debugging
+A Segger JLink may be used with the SWD protocol to connect to both mainboards used by the project. 
+- Use the standard SWD 10 pin header for the nRF52840 device.
+- For the M4 express, the following pins will need to be connected:
+  - VRef
+  - Gnd
+  - Rst
+  - Swclk (on back of board)
+  - Swdio (on back of board)
