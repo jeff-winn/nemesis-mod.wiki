@@ -2,7 +2,7 @@
 ### Nerf Blaster Service
 Service UUID: 6817ff09-0000-95b0-47be-c4d08729f1f0
 
-#### Characteristics
+**Characteristics**
 * Flywheel Speed (UUID: 00000100-0000-95b0-47be-c4d08729f1f0)
 * Belt Speed (UUID: 00000101-0000-95b0-47be-c4d08729f1f0)
 * Hopper Lock (UUID: 00000102-0000-95b0-47be-c4d08729f1f0)
@@ -14,7 +14,7 @@ Service UUID: 6817ff09-0000-95b0-47be-c4d08729f1f0
 ### Configuration Service
 Service UUID: 6817ff09-0001-95b0-47be-c4d08729f1f0
 
-#### Characteristics
+**Characteristics**
 * Flywheel Normal Speed (UUID: 00000100-0001-95b0-47be-c4d08729f1f0)
 * Flywheel Kid Speed (UUID: 00000101-0001-95b0-47be-c4d08729f1f0)
 * Flywheel Ludicrous Speed (UUID: 00000102-0001-95b0-47be-c4d08729f1f0)
@@ -28,7 +28,7 @@ Service UUID: 6817ff09-0001-95b0-47be-c4d08729f1f0
 ### Notification Service (support discontinued)
 Service UUID: 6817ff09-0002-95b0-47be-c4d08729f1f0
 
-#### Characteristics
+**Characteristics**
 * Flywheel Motor 1 Current Milliamps (UUID: 00000107-0000-95b0-47be-c4d08729f1f0)
 * Flywheel Motor 2 Current Milliamps (UUID: 00000108-0000-95b0-47be-c4d08729f1f0)
 * Belt Motor Current Milliamps (UUID: 00000109-0000-95b0-47be-c4d08729f1f0)
