@@ -1,4 +1,4 @@
-## How to pair
+## Pairing to your blaster
 This device has a default PIN code of 000000 when prompted, enter it into the field.
 
 ## GATT services and Characteristics
