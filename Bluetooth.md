@@ -1,3 +1,6 @@
+## How to pair
+This device has a default PIN code of 000000 when prompted, enter it into the field.
+
 ## GATT services and Characteristics
 ### Nerf Blaster Service
 Service UUID: 6817ff09-0000-95b0-47be-c4d08729f1f0
