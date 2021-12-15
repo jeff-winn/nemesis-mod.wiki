@@ -1,3 +1,8 @@
+## Installing the hardware
+The optional Feather simply needs to be stacked on top of the M4 express mainboard and the entire device restarted.
+
+The presence of the Bluetooth Feather will automatically be detected and initialize for you.
+
 ## Pairing to your blaster
 This device has a default PIN code of 000000 when prompted, enter it into the field.
 
