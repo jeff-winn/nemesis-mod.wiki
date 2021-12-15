@@ -24,6 +24,8 @@ Service UUID: 6817ff09-0000-95b0-47be-c4d08729f1f0
 ***
 
 ### Configuration Service
+Allows modifying the various configuration settings.
+
 Service UUID: 6817ff09-0001-95b0-47be-c4d08729f1f0
 
 **Characteristics**
