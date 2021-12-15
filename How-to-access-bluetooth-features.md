@@ -9,7 +9,9 @@ This device has a default PIN code of 000000 when prompted, enter it into the fi
 ## GATT services and Characteristics
 If you want to write your own applications to interact with the device, the services and characteristics listed below are available:
 
-### Nerf Blaster Service
+### Blaster Service
+Allows control over the various motors.
+
 Service UUID: 6817ff09-0000-95b0-47be-c4d08729f1f0
 
 **Characteristics**
