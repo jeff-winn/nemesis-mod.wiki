@@ -39,7 +39,7 @@ Service UUID: 6817ff09-0001-95b0-47be-c4d08729f1f0
 
 ***
 
-### Notification Service (support discontinued)
+### Notification Service (discontinued)
 Service UUID: 6817ff09-0002-95b0-47be-c4d08729f1f0
 
 **Characteristics**
