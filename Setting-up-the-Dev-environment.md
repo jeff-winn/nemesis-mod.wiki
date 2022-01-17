@@ -4,7 +4,7 @@ To setup your development environment you'll need to download the following tool
 - Visual Studio Code - https://code.visualstudio.com/
   - With the C/C++ extension
 - Arduino IDE - https://www.arduino.cc/en/Main/Software
-- MinGW (with msys-base-bin package)
+- MinGW (with msys-base-bin package) - https://osdn.net/projects/mingw
 
 # Setting up VS Code
 You will also need to install some extensions within VS Code to edit and work with the Arduino toolset.
