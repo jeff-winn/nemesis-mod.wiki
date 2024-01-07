@@ -6,6 +6,13 @@ To setup your development environment you'll need to download the following tool
 - Arduino IDE - https://www.arduino.cc/en/Main/Software
 - MinGW (with msys-base-bin package) - https://osdn.net/projects/mingw
 
+# Cloning the repository
+Because this project requires the use of symbolic links, you will need to use the command line to clone the repository. Visual Studio Code can do it, but it does not permit symbolic links by default.
+
+```shell
+git clone -c core.symlinks=true https://github.com/jeff-winn/nemesis-mod.git
+```
+
 # Setting up VS Code
 You will also need to install some extensions within VS Code to edit and work with the Arduino toolset.
 
